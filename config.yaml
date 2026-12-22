@@ -1,0 +1,19 @@
+data:
+  csv_path: data/Tweets.csv
+  timezone: America/New_York
+  train_end: "2015-02-21"     # last training day (inclusive)
+  val_day: "2015-02-22"       # epoch selection
+  test_start: "2015-02-23"    # held-out evaluation
+
+model:
+  base: cardiffnlp/twitter-roberta-base-sentiment-latest
+  max_length: 64
+
+train:
+  epochs: 3
+  batch_size: 32
+  learning_rate: 2.0e-5
+  weight_decay: 0.01
+  warmup_fraction: 0.1
+  seed: 42
+  output_dir: models/airline_roberta
