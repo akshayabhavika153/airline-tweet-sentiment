@@ -1,0 +1,38 @@
+{
+  "airline": "United",
+  "model": "cardiffnlp/twitter-roberta-base-sentiment-latest",
+  "tweets": 3822,
+  "speedup": 10000,
+  "elapsed_s": 64.8,
+  "throughput_per_s": 59.0,
+  "latency_ms": {
+    "p50": 13.4,
+    "p95": 36.0,
+    "max": 264.1
+  },
+  "batch_size": {
+    "mean": 1.32,
+    "max": 9
+  },
+  "negative_share": 0.555,
+  "alerts": [
+    {
+      "window_start": "2015-02-18T00:00:00-05:00",
+      "tweets": 35,
+      "negative_share": 0.686,
+      "normal": 0.534
+    },
+    {
+      "window_start": "2015-02-22T03:00:00-05:00",
+      "tweets": 28,
+      "negative_share": 0.75,
+      "normal": 0.538
+    },
+    {
+      "window_start": "2015-02-23T00:00:00-05:00",
+      "tweets": 70,
+      "negative_share": 0.743,
+      "normal": 0.552
+    }
+  ]
+}

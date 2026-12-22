@@ -1,0 +1,130 @@
+{
+  "model_dir": "models/airline_roberta",
+  "test_tweets": 4559,
+  "test_days": "2015-02-23 onwards",
+  "results": {
+    "baseline (always negative)": {
+      "accuracy": 0.6348,
+      "macro_f1": 0.2589,
+      "per_class": {
+        "negative": {
+          "precision": 0.6348,
+          "recall": 1.0,
+          "f1-score": 0.7766,
+          "support": 2894.0
+        },
+        "neutral": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 1020.0
+        },
+        "positive": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 645.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          2894,
+          0,
+          0
+        ],
+        [
+          1020,
+          0,
+          0
+        ],
+        [
+          645,
+          0,
+          0
+        ]
+      ]
+    },
+    "original": {
+      "accuracy": 0.7565,
+      "macro_f1": 0.7172,
+      "per_class": {
+        "negative": {
+          "precision": 0.9335,
+          "recall": 0.7661,
+          "f1-score": 0.8415,
+          "support": 2894.0
+        },
+        "neutral": {
+          "precision": 0.5203,
+          "recall": 0.6529,
+          "f1-score": 0.5791,
+          "support": 1020.0
+        },
+        "positive": {
+          "precision": 0.6261,
+          "recall": 0.8775,
+          "f1-score": 0.7308,
+          "support": 645.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          2217,
+          548,
+          129
+        ],
+        [
+          145,
+          666,
+          209
+        ],
+        [
+          13,
+          66,
+          566
+        ]
+      ]
+    },
+    "fine-tuned": {
+      "accuracy": 0.8405,
+      "macro_f1": 0.7851,
+      "per_class": {
+        "negative": {
+          "precision": 0.891,
+          "recall": 0.9267,
+          "f1-score": 0.9085,
+          "support": 2894.0
+        },
+        "neutral": {
+          "precision": 0.7566,
+          "recall": 0.5941,
+          "f1-score": 0.6656,
+          "support": 1020.0
+        },
+        "positive": {
+          "precision": 0.7273,
+          "recall": 0.8434,
+          "f1-score": 0.781,
+          "support": 645.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          2682,
+          136,
+          76
+        ],
+        [
+          286,
+          606,
+          128
+        ],
+        [
+          42,
+          59,
+          544
+        ]
+      ]
+    }
+  }
+}

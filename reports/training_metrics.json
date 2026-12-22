@@ -1,0 +1,86 @@
+{
+  "trained_at": "2026-12-22T17:35:18+00:00",
+  "base_model": "cardiffnlp/twitter-roberta-base-sentiment-latest",
+  "seed": 42,
+  "train_tweets": 7036,
+  "val_tweets": 2991,
+  "train_seconds": 148.2,
+  "device": "cuda",
+  "versions": {
+    "torch": "2.14.1+cu130",
+    "transformers": "5.24.1"
+  },
+  "best_val": {
+    "accuracy": 0.8954,
+    "macro_f1": 0.8253,
+    "loss": 0.3039
+  },
+  "history": [
+    {
+      "epoch": 0.25,
+      "loss": 0.4744
+    },
+    {
+      "epoch": 0.5,
+      "loss": 0.4243
+    },
+    {
+      "epoch": 0.75,
+      "loss": 0.3895
+    },
+    {
+      "epoch": 1.0,
+      "loss": 0.3928
+    },
+    {
+      "epoch": 1.0,
+      "eval_loss": 0.2899,
+      "eval_accuracy": 0.893,
+      "eval_macro_f1": 0.8217
+    },
+    {
+      "epoch": 1.25,
+      "loss": 0.2814
+    },
+    {
+      "epoch": 1.5,
+      "loss": 0.2784
+    },
+    {
+      "epoch": 1.75,
+      "loss": 0.2876
+    },
+    {
+      "epoch": 2.0,
+      "loss": 0.2711
+    },
+    {
+      "epoch": 2.0,
+      "eval_loss": 0.3039,
+      "eval_accuracy": 0.8954,
+      "eval_macro_f1": 0.8253
+    },
+    {
+      "epoch": 2.25,
+      "loss": 0.2015
+    },
+    {
+      "epoch": 2.5,
+      "loss": 0.1841
+    },
+    {
+      "epoch": 2.75,
+      "loss": 0.2099
+    },
+    {
+      "epoch": 3.0,
+      "loss": 0.1802
+    },
+    {
+      "epoch": 3.0,
+      "eval_loss": 0.3479,
+      "eval_accuracy": 0.8887,
+      "eval_macro_f1": 0.821
+    }
+  ]
+}
